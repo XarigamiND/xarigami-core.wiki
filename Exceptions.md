@@ -57,7 +57,9 @@ Other:
 
 * ``PHPException`` (derived from Exception, no more code)
 
-Interface:
+Interface 
+
+However actual ``xarExceptions`` implementation is ``__construct($vars = null, $msg = null, $hint = null)``.
 
 ```
 interface IxarExceptions {
