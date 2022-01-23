@@ -4,6 +4,7 @@ Some documentation will be here.
 
 * [[Exceptions]] - List of Xariagami defined exceptions
 * [[ADOdb]] - ADOdb integration related notes
+* [[PHPMailer]] - used in _mail_ module.
 
 ## External links
 
